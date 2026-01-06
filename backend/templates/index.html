@@ -1,0 +1,507 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Renaicon - Empowering Legal Minds with Expert Guidance</title>
+    <meta name="description"
+        content="Professional law consulting and education platform offering expert legal training, courses, and career guidance for law students, advocates, and legal professionals.">
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+        }
+    </script>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Custom Styles -->
+    <link rel="stylesheet" href="/static/styles.css">
+</head>
+
+<body class="font-inter bg-white dark:bg-gray-900 transition-colors duration-300">
+
+    <!-- Navigation -->
+    <nav id="navbar" class="fixed top-0 left-0 right-0 z-50 transition-all duration-300">
+        <div class="container mx-auto px-6 py-4">
+            <div class="flex items-center justify-between">
+                <!-- Logo -->
+                <a href="index.html" class="flex items-center space-x-2 group">
+                    <div
+                        class="w-10 h-10 bg-gradient-to-br from-amber-500 to-amber-700 rounded-lg flex items-center justify-center transform group-hover:scale-110 transition-transform duration-300">
+                        <i class="fas fa-balance-scale text-white text-xl"></i>
+                    </div>
+                    <span class="text-2xl font-playfair font-bold text-gray-900 dark:text-white">Renaicon</span>
+                </a>
+
+                <!-- Desktop Menu -->
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="index.html" class="nav-link active">Home</a>
+                    <a href="about.html" class="nav-link">About</a>
+                    <a href="courses.html" class="nav-link">Courses</a>
+                    <a href="blogs.html" class="nav-link">Blogs</a>
+                    <a href="login.html" class="btn-primary">Login</a>
+                </div>
+
+                <!-- Theme Toggle -->
+                <button id="themeToggle"
+                    class="hidden md:block ml-4 p-2 rounded-lg hover:bg-gray-100 dark:hover:bg-gray-800 transition-colors">
+                    <i class="fas fa-moon dark:hidden text-gray-700"></i>
+                    <i class="fas fa-sun hidden dark:block text-yellow-400"></i>
+                </button>
+
+                <!-- Mobile Menu Button -->
+                <button id="mobileMenuBtn" class="md:hidden text-gray-700 dark:text-gray-300">
+                    <i class="fas fa-bars text-2xl"></i>
+                </button>
+            </div>
+
+            <!-- Mobile Menu -->
+            <div id="mobileMenu" class="hidden md:hidden mt-4 pb-4 space-y-3">
+                <a href="index.html" class="block nav-link-mobile">Home</a>
+                <a href="about.html" class="block nav-link-mobile">About</a>
+                <a href="courses.html" class="block nav-link-mobile">Courses</a>
+                <a href="blogs.html" class="block nav-link-mobile">Blogs</a>
+                <a href="login.html" class="block nav-link-mobile">Login</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero" class="relative min-h-screen flex items-center justify-center overflow-hidden pt-20">
+        <!-- Background Image with Overlay -->
+        <div class="absolute inset-0">
+            <img src="/static/images/lady-justice.jpg" alt="Lady Justice" class="w-full h-full object-cover">
+            <!-- Much darker overlay for maximum text readability -->
+            <div class="absolute inset-0 bg-gradient-to-br from-black/85 via-gray-900/85 to-blue-900/85"></div>
+        </div>
+
+        <!-- Subtle pattern overlay -->
+        <div class="absolute inset-0 opacity-10">
+            <div class="absolute inset-0"
+                style="background-image: url('data:image/svg+xml,%3Csvg width=&quot;60&quot; height=&quot;60&quot; viewBox=&quot;0 0 60 60&quot; xmlns=&quot;http://www.w3.org/2000/svg&quot;%3E%3Cg fill=&quot;none&quot; fill-rule=&quot;evenodd&quot;%3E%3Cg fill=&quot;%23ffffff&quot; fill-opacity=&quot;0.4&quot;%3E%3Cpath d=&quot;M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z&quot;/%3E%3C/g%3E%3C/g%3E%3C/svg%3E');">
+            </div>
+        </div>
+
+        <!-- Hero Content -->
+        <div class="container mx-auto px-6 relative z-10">
+            <div class="max-w-4xl mx-auto text-center">
+                <h1 class="text-5xl md:text-7xl font-playfair font-bold text-white mb-6 animate-fade-in-up"
+                    style="text-shadow: 4px 4px 20px rgba(0,0,0,1), 0 0 40px rgba(0,0,0,0.8), 2px 2px 4px rgba(0,0,0,1);">
+                    Empowering Legal Minds with <span class="text-amber-400 font-extrabold"
+                        style="text-shadow: 4px 4px 20px rgba(0,0,0,1), 0 0 40px rgba(217,119,6,0.8), 2px 2px 4px rgba(0,0,0,1);">Expert
+                        Guidance</span>
+                </h1>
+                <p class="text-xl md:text-2xl text-white font-semibold mb-12 animate-fade-in-up animation-delay-200"
+                    style="text-shadow: 3px 3px 15px rgba(0,0,0,1), 0 0 30px rgba(0,0,0,0.8), 1px 1px 3px rgba(0,0,0,1);">
+                    Transform your legal career with comprehensive training, expert mentorship, and industry-recognized
+                    certifications
+                </p>
+
+                <!-- CTA Buttons -->
+                <div class="flex flex-col sm:flex-row gap-4 justify-center animate-fade-in-up animation-delay-400">
+                    <button onclick="scrollToConsultation()" class="btn-primary text-lg px-8 py-4">
+                        <i class="fas fa-calendar-check mr-2"></i>
+                        Book Free Consultation
+                    </button>
+                    <a href="courses.html" class="btn-secondary text-lg px-8 py-4">
+                        <i class="fas fa-graduation-cap mr-2"></i>
+                        Explore Courses
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Scroll Indicator -->
+        <div class="absolute bottom-10 left-1/2 transform -translate-x-1/2 animate-bounce">
+            <i class="fas fa-chevron-down text-3xl text-amber-600 dark:text-amber-400"></i>
+        </div>
+    </section>
+
+    <!-- Free Consultation Form Section -->
+    <section id="consultation"
+        class="py-20 bg-gradient-to-br from-gray-50 to-gray-100 dark:from-gray-800 dark:to-gray-900 relative overflow-hidden">
+        <div class="absolute inset-0 opacity-5">
+            <i class="fas fa-balance-scale absolute top-10 right-10 text-9xl"></i>
+        </div>
+
+        <div class="container mx-auto px-6 relative z-10">
+            <div class="max-w-2xl mx-auto">
+                <div class="text-center mb-12">
+                    <h2 class="text-4xl md:text-5xl font-playfair font-bold text-gray-900 dark:text-white mb-4">
+                        Book Your Free Consultation
+                    </h2>
+                    <p class="text-lg text-gray-600 dark:text-gray-300">
+                        Take the first step towards legal excellence. Our experts are here to guide you.
+                    </p>
+                </div>
+
+                <form id="consultationForm" class="glass-card p-8 rounded-2xl">
+                    <div class="space-y-6">
+                        <div class="form-group">
+                            <label for="fullName" class="form-label">Full Name *</label>
+                            <input type="text" id="fullName" required class="form-input"
+                                placeholder="Enter your full name">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email" class="form-label">Email Address *</label>
+                            <input type="email" id="email" required class="form-input"
+                                placeholder="your.email@example.com">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="phone" class="form-label">Phone Number *</label>
+                            <input type="tel" id="phone" required class="form-input" placeholder="+91 XXXXX XXXXX">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="qualification" class="form-label">Qualification *</label>
+                            <select id="qualification" required class="form-input">
+                                <option value="">Select your qualification</option>
+                                <option value="law-student">Law Student</option>
+                                <option value="llb">LLB Graduate</option>
+                                <option value="llm">LLM Graduate</option>
+                                <option value="advocate">Practicing Advocate</option>
+                                <option value="judiciary">Judiciary Aspirant</option>
+                                <option value="corporate">Corporate Professional</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+
+                        <button type="submit" class="btn-primary w-full text-lg py-4">
+                            <i class="fas fa-paper-plane mr-2"></i>
+                            Submit Consultation Request
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Who Can Join Section -->
+    <section id="who-can-join" class="py-20 relative overflow-hidden">
+        <div class="absolute inset-0 opacity-5">
+            <i class="fas fa-gavel absolute bottom-10 left-10 text-9xl transform rotate-12"></i>
+        </div>
+
+        <div class="container mx-auto px-6 relative z-10">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl md:text-5xl font-playfair font-bold text-gray-900 dark:text-white mb-4">
+                    Who Can Join Renaicon?
+                </h2>
+                <p class="text-lg text-gray-600 dark:text-gray-300 max-w-2xl mx-auto">
+                    Our comprehensive programs are designed for aspiring and established legal professionals
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Card 1 -->
+                <div class="feature-card group">
+                    <div class="icon-wrapper bg-gradient-to-br from-blue-500 to-blue-700">
+                        <i class="fas fa-user-graduate text-4xl"></i>
+                    </div>
+                    <h3 class="text-2xl font-playfair font-bold text-gray-900 dark:text-white mb-3">Law Students</h3>
+                    <p class="text-gray-600 dark:text-gray-300">
+                        Build a strong foundation with practical legal knowledge and skills
+                    </p>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="feature-card group">
+                    <div class="icon-wrapper bg-gradient-to-br from-amber-500 to-amber-700">
+                        <i class="fas fa-briefcase text-4xl"></i>
+                    </div>
+                    <h3 class="text-2xl font-playfair font-bold text-gray-900 dark:text-white mb-3">Advocates</h3>
+                    <p class="text-gray-600 dark:text-gray-300">
+                        Enhance your practice with advanced legal strategies and expertise
+                    </p>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="feature-card group">
+                    <div class="icon-wrapper bg-gradient-to-br from-purple-500 to-purple-700">
+                        <i class="fas fa-landmark text-4xl"></i>
+                    </div>
+                    <h3 class="text-2xl font-playfair font-bold text-gray-900 dark:text-white mb-3">Judiciary Aspirants
+                    </h3>
+                    <p class="text-gray-600 dark:text-gray-300">
+                        Prepare for judicial services with comprehensive exam-focused training
+                    </p>
+                </div>
+
+                <!-- Card 4 -->
+                <div class="feature-card group">
+                    <div class="icon-wrapper bg-gradient-to-br from-green-500 to-green-700">
+                        <i class="fas fa-building text-4xl"></i>
+                    </div>
+                    <h3 class="text-2xl font-playfair font-bold text-gray-900 dark:text-white mb-3">Corporate
+                        Professionals</h3>
+                    <p class="text-gray-600 dark:text-gray-300">
+                        Master corporate law and compliance for business excellence
+                    </p>
+                </div>
+
+                <!-- Card 5 -->
+                <div class="feature-card group">
+                    <div class="icon-wrapper bg-gradient-to-br from-red-500 to-red-700">
+                        <i class="fas fa-search text-4xl"></i>
+                    </div>
+                    <h3 class="text-2xl font-playfair font-bold text-gray-900 dark:text-white mb-3">Legal Researchers
+                    </h3>
+                    <p class="text-gray-600 dark:text-gray-300">
+                        Develop advanced research skills and analytical capabilities
+                    </p>
+                </div>
+
+                <!-- Card 6 -->
+                <div class="feature-card group">
+                    <div class="icon-wrapper bg-gradient-to-br from-indigo-500 to-indigo-700">
+                        <i class="fas fa-users text-4xl"></i>
+                    </div>
+                    <h3 class="text-2xl font-playfair font-bold text-gray-900 dark:text-white mb-3">Everyone Else</h3>
+                    <p class="text-gray-600 dark:text-gray-300">
+                        Anyone passionate about law and justice is welcome to learn
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Who We Are Section -->
+    <section id="who-we-are"
+        class="py-20 bg-gradient-to-br from-gray-50 to-gray-100 dark:from-gray-800 dark:to-gray-900 relative overflow-hidden">
+        <div class="absolute inset-0 opacity-5">
+            <i class="fas fa-balance-scale absolute top-20 right-20 text-9xl"></i>
+        </div>
+
+        <div class="container mx-auto px-6 relative z-10">
+            <div class="max-w-4xl mx-auto text-center mb-16">
+                <h2 class="text-4xl md:text-5xl font-playfair font-bold text-gray-900 dark:text-white mb-6">
+                    Who We Are
+                </h2>
+                <p class="text-lg text-gray-600 dark:text-gray-300 leading-relaxed mb-8">
+                    Renaicon is a premier legal education and consulting platform dedicated to empowering the next
+                    generation of legal professionals. Founded by experienced advocates and legal educators, we bridge
+                    the gap between academic learning and practical legal expertise.
+                </p>
+                <p class="text-lg text-gray-600 dark:text-gray-300 leading-relaxed">
+                    Our mission is to provide world-class legal training that combines theoretical knowledge with
+                    real-world application, ensuring our students are fully prepared for successful legal careers.
+                </p>
+            </div>
+
+            <!-- Stats Counter -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-5xl mx-auto">
+                <div class="glass-card p-8 text-center transform hover:scale-105 transition-transform duration-300">
+                    <div class="text-5xl font-bold text-gradient mb-2 counter" data-target="15">0</div>
+                    <div class="text-xl font-playfair text-gray-700 dark:text-gray-300">Years of Experience</div>
+                </div>
+
+                <div class="glass-card p-8 text-center transform hover:scale-105 transition-transform duration-300">
+                    <div class="text-5xl font-bold text-gradient mb-2 counter" data-target="5000">0</div>
+                    <div class="text-xl font-playfair text-gray-700 dark:text-gray-300">Students Trained</div>
+                </div>
+
+                <div class="glass-card p-8 text-center transform hover:scale-105 transition-transform duration-300">
+                    <div class="text-5xl font-bold text-gradient mb-2 counter" data-target="50">0</div>
+                    <div class="text-xl font-playfair text-gray-700 dark:text-gray-300">Courses Offered</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Renaicon Section -->
+    <section id="why-choose" class="py-20 relative overflow-hidden">
+        <div class="absolute inset-0 opacity-5">
+            <i class="fas fa-gavel absolute top-10 left-10 text-9xl"></i>
+        </div>
+
+        <div class="container mx-auto px-6 relative z-10">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl md:text-5xl font-playfair font-bold text-gray-900 dark:text-white mb-4">
+                    Why Choose Renaicon?
+                </h2>
+                <p class="text-lg text-gray-600 dark:text-gray-300 max-w-2xl mx-auto">
+                    We provide comprehensive legal education that goes beyond textbooks
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- Reason 1 -->
+                <div class="glass-card-glow p-8 text-center">
+                    <div
+                        class="w-20 h-20 mx-auto mb-6 bg-gradient-to-br from-amber-500 to-amber-700 rounded-full flex items-center justify-center transform hover:rotate-12 transition-transform duration-300">
+                        <i class="fas fa-chalkboard-teacher text-3xl text-white"></i>
+                    </div>
+                    <h3 class="text-xl font-playfair font-bold text-gray-900 dark:text-white mb-3">Expert Mentors</h3>
+                    <p class="text-gray-600 dark:text-gray-300">
+                        Learn from practicing advocates, judges, and legal scholars with decades of experience
+                    </p>
+                </div>
+
+                <!-- Reason 2 -->
+                <div class="glass-card-glow p-8 text-center">
+                    <div
+                        class="w-20 h-20 mx-auto mb-6 bg-gradient-to-br from-blue-500 to-blue-700 rounded-full flex items-center justify-center transform hover:rotate-12 transition-transform duration-300">
+                        <i class="fas fa-hands-helping text-3xl text-white"></i>
+                    </div>
+                    <h3 class="text-xl font-playfair font-bold text-gray-900 dark:text-white mb-3">Practical Training
+                    </h3>
+                    <p class="text-gray-600 dark:text-gray-300">
+                        Real-world case studies, moot courts, and hands-on legal practice sessions
+                    </p>
+                </div>
+
+                <!-- Reason 3 -->
+                <div class="glass-card-glow p-8 text-center">
+                    <div
+                        class="w-20 h-20 mx-auto mb-6 bg-gradient-to-br from-green-500 to-green-700 rounded-full flex items-center justify-center transform hover:rotate-12 transition-transform duration-300">
+                        <i class="fas fa-certificate text-3xl text-white"></i>
+                    </div>
+                    <h3 class="text-xl font-playfair font-bold text-gray-900 dark:text-white mb-3">Recognized
+                        Certifications</h3>
+                    <p class="text-gray-600 dark:text-gray-300">
+                        Industry-recognized certificates that enhance your professional credibility
+                    </p>
+                </div>
+
+                <!-- Reason 4 -->
+                <div class="glass-card-glow p-8 text-center">
+                    <div
+                        class="w-20 h-20 mx-auto mb-6 bg-gradient-to-br from-purple-500 to-purple-700 rounded-full flex items-center justify-center transform hover:rotate-12 transition-transform duration-300">
+                        <i class="fas fa-user-tie text-3xl text-white"></i>
+                    </div>
+                    <h3 class="text-xl font-playfair font-bold text-gray-900 dark:text-white mb-3">Career Guidance</h3>
+                    <p class="text-gray-600 dark:text-gray-300">
+                        Comprehensive placement support and career counseling for your success
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Courses Section -->
+    <section id="featured-courses"
+        class="py-20 bg-gradient-to-br from-gray-50 to-gray-100 dark:from-gray-800 dark:to-gray-900 relative overflow-hidden">
+        <div class="absolute inset-0 opacity-5">
+            <i class="fas fa-balance-scale absolute bottom-10 right-10 text-9xl"></i>
+        </div>
+
+        <div class="container mx-auto px-6 relative z-10">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl md:text-5xl font-playfair font-bold text-gray-900 dark:text-white mb-4">
+                    Featured Courses
+                </h2>
+                <p class="text-lg text-gray-600 dark:text-gray-300 max-w-2xl mx-auto">
+                    Explore our most popular legal training programs
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8" id="featuredCoursesContainer">
+                <!-- Courses will be loaded dynamically -->
+            </div>
+
+            <div class="text-center mt-12">
+                <a href="courses.html" class="btn-primary text-lg px-8 py-4">
+                    <i class="fas fa-th-large mr-2"></i>
+                    View All Courses
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12 relative overflow-hidden">
+        <div class="absolute inset-0 opacity-5">
+            <i class="fas fa-gavel absolute top-10 right-10 text-9xl"></i>
+        </div>
+
+        <div class="container mx-auto px-6 relative z-10">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8 mb-8">
+                <!-- About -->
+                <div>
+                    <div class="flex items-center space-x-2 mb-4">
+                        <div
+                            class="w-10 h-10 bg-gradient-to-br from-amber-500 to-amber-700 rounded-lg flex items-center justify-center">
+                            <i class="fas fa-balance-scale text-white"></i>
+                        </div>
+                        <span class="text-2xl font-playfair font-bold">Renaicon</span>
+                    </div>
+                    <p class="text-gray-400">
+                        Empowering legal minds with expert guidance and world-class training.
+                    </p>
+                </div>
+
+                <!-- Quick Links -->
+                <div>
+                    <h3 class="text-lg font-playfair font-bold mb-4">Quick Links</h3>
+                    <ul class="space-y-2">
+                        <li><a href="index.html" class="text-gray-400 hover:text-amber-500 transition-colors">Home</a>
+                        </li>
+                        <li><a href="about.html" class="text-gray-400 hover:text-amber-500 transition-colors">About</a>
+                        </li>
+                        <li><a href="courses.html"
+                                class="text-gray-400 hover:text-amber-500 transition-colors">Courses</a></li>
+                        <li><a href="blogs.html" class="text-gray-400 hover:text-amber-500 transition-colors">Blogs</a>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Contact -->
+                <div>
+                    <h3 class="text-lg font-playfair font-bold mb-4">Contact Us</h3>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><i class="fas fa-phone mr-2"></i>+91 98765 43210</li>
+                        <li><i class="fas fa-envelope mr-2"></i>info@renaicon.com</li>
+                        <li><i class="fas fa-map-marker-alt mr-2"></i>New Delhi, India</li>
+                    </ul>
+                </div>
+
+                <!-- Social Links -->
+                <div>
+                    <h3 class="text-lg font-playfair font-bold mb-4">Follow Us</h3>
+                    <div class="flex space-x-4">
+                        <a href="#"
+                            class="w-10 h-10 bg-gray-800 rounded-full flex items-center justify-center hover:bg-amber-600 transition-colors">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="#"
+                            class="w-10 h-10 bg-gray-800 rounded-full flex items-center justify-center hover:bg-amber-600 transition-colors">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                        <a href="#"
+                            class="w-10 h-10 bg-gray-800 rounded-full flex items-center justify-center hover:bg-amber-600 transition-colors">
+                            <i class="fab fa-linkedin-in"></i>
+                        </a>
+                        <a href="#"
+                            class="w-10 h-10 bg-gray-800 rounded-full flex items-center justify-center hover:bg-amber-600 transition-colors">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="border-t border-gray-800 pt-8 text-center text-gray-400">
+                <p>&copy; 2026 Renaicon. All rights reserved. | Designed with <i class="fas fa-heart text-red-500"></i>
+                    for Legal Excellence</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="/static/script.js"></script>
+</body>
+
+</html>

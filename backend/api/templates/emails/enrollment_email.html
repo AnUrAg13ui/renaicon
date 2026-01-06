@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <style>
+        body {
+            font-family: 'Helvetica', sans-serif;
+            background-color: #f3f4f6;
+            margin: 0;
+            padding: 0;
+        }
+
+        .container {
+            max-width: 600px;
+            margin: 0 auto;
+            background-color: #ffffff;
+            border-top: 5px solid #d97706;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        .header {
+            background-image: linear-gradient(rgba(30, 58, 138, 0.9), rgba(15, 23, 42, 0.9)), url('https://images.unsplash.com/photo-1589829545856-d10d557cf95f?auto=format&fit=crop&w=600&q=80');
+            background-size: cover;
+            padding: 40px;
+            text-align: center;
+            color: #ffffff;
+        }
+
+        .logo {
+            font-size: 32px;
+            font-weight: bold;
+            font-family: 'Georgia', serif;
+            color: #ffffff;
+            margin-bottom: 10px;
+        }
+
+        .tagline {
+            font-size: 16px;
+            color: #fbbf24;
+            font-weight: 500;
+        }
+
+        .content {
+            padding: 40px 30px;
+            color: #333333;
+            line-height: 1.6;
+        }
+
+        .success-icon {
+            text-align: center;
+            font-size: 48px;
+            color: #16a34a;
+            margin-bottom: 20px;
+        }
+
+        .course-card {
+            border: 1px solid #e2e8f0;
+            border-radius: 8px;
+            padding: 20px;
+            background-color: #f8fafc;
+            margin: 20px 0;
+        }
+
+        .course-title {
+            font-size: 18px;
+            font-weight: bold;
+            color: #1e3a8a;
+            margin-bottom: 5px;
+        }
+
+        .course-price {
+            font-size: 24px;
+            font-weight: bold;
+            color: #d97706;
+        }
+
+        .steps {
+            background-color: #fff7ed;
+            padding: 20px;
+            border-radius: 8px;
+            margin-top: 20px;
+        }
+
+        .step-item {
+            margin-bottom: 10px;
+            display: flex;
+            align-items: start;
+        }
+
+        .step-num {
+            background: #d97706;
+            color: white;
+            width: 24px;
+            height: 24px;
+            border-radius: 50%;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            margin-right: 10px;
+            font-size: 12px;
+            flex-shrink: 0;
+        }
+
+        .footer {
+            background-color: #f1f5f9;
+            padding: 20px;
+            text-align: center;
+            color: #64748b;
+            font-size: 12px;
+            border-top: 1px solid #e2e8f0;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <div class="header">
+            <div class="logo">RENAICON</div>
+            <div class="tagline">Empowering Legal Minds</div>
+        </div>
+        <div class="content">
+            <div class="success-icon">&#10004;</div>
+            <h2 style="text-align: center; color: #0f172a; margin-top: 0;">Application Received</h2>
+
+            <p>Dear {{ user_name }},</p>
+            <p>Congratulations on taking the next step in your legal career! We have received your application for the
+                following program:</p>
+
+            <div class="course-card">
+                <div class="course-title">{{ course_title }}</div>
+                <div style="font-size: 14px; color: #64748b; margin-bottom: 10px;">{{ course_mode }} | {{
+                    course_duration }}</div>
+                <div class="course-price">{{ course_price }}</div>
+            </div>
+
+            <div class="steps">
+                <h4 style="margin-top: 0; color: #9a3412;">What Happens Next?</h4>
+                <div class="step-item">
+                    <span class="step-num">1</span>
+                    <div>Our admissions team will review your profile.</div>
+                </div>
+                <div class="step-item">
+                    <span class="step-num">2</span>
+                    <div>We will send you the detailed syllabus and payment link.</div>
+                </div>
+                <div class="step-item">
+                    <span class="step-num">3</span>
+                    <div>Once verified, you will receive your Student ID.</div>
+                </div>
+            </div>
+
+            <p style="text-align: center; margin-top: 30px;">
+                <a href="#"
+                    style="background-color: #1e3a8a; color: white; padding: 12px 30px; text-decoration: none; border-radius: 50px; font-weight: bold;">View
+                    Application Status</a>
+            </p>
+        </div>
+        <div class="footer">
+            You received this email because you applied for a course at Renaicon.<br>
+            &copy; 2026 Renaicon Legal Training
+        </div>
+    </div>
+</body>
+
+</html>

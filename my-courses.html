@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Courses - Renaicon</title>
+    <meta name="description"
+        content="Explore comprehensive legal training courses at Renaicon. Expert-led programs in constitutional law, criminal law, corporate law, and more.">
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+        }
+    </script>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body class="font-inter bg-white dark:bg-gray-900 transition-colors duration-300">
+
+    <!-- Navigation -->
+    <nav id="navbar" class="fixed top-0 left-0 right-0 z-50 transition-all duration-300">
+        <div class="container mx-auto px-6 py-4">
+            <div class="flex items-center justify-between">
+                <a href="index.html" class="flex items-center space-x-2 group">
+                    <div
+                        class="w-10 h-10 bg-gradient-to-br from-amber-500 to-amber-700 rounded-lg flex items-center justify-center transform group-hover:scale-110 transition-transform duration-300">
+                        <i class="fas fa-balance-scale text-white text-xl"></i>
+                    </div>
+                    <span class="text-2xl font-playfair font-bold text-gray-900 dark:text-white">Renaicon</span>
+                </a>
+
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="index.html" class="nav-link">Home</a>
+                    <a href="about.html" class="nav-link">About</a>
+                    <a href="courses.html" class="nav-link active">Courses</a>
+                    <a href="blogs.html" class="nav-link">Blogs</a>
+                    <a href="login.html" class="btn-primary">Login</a>
+                </div>
+
+                <button id="themeToggle"
+                    class="hidden md:block ml-4 p-2 rounded-lg hover:bg-gray-100 dark:hover:bg-gray-800 transition-colors">
+                    <i class="fas fa-moon dark:hidden text-gray-700"></i>
+                    <i class="fas fa-sun hidden dark:block text-yellow-400"></i>
+                </button>
+
+                <button id="mobileMenuBtn" class="md:hidden text-gray-700 dark:text-gray-300">
+                    <i class="fas fa-bars text-2xl"></i>
+                </button>
+            </div>
+
+            <div id="mobileMenu" class="hidden md:hidden mt-4 pb-4 space-y-3">
+                <a href="index.html" class="block nav-link-mobile">Home</a>
+                <a href="about.html" class="block nav-link-mobile">About</a>
+                <a href="courses.html" class="block nav-link-mobile">Courses</a>
+                <a href="blogs.html" class="block nav-link-mobile">Blogs</a>
+                <a href="login.html" class="block nav-link-mobile">Login</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <header class="bg-gray-900 text-white pt-32 pb-20 relative overflow-hidden">
+        <div class="absolute inset-0 opacity-10">
+            <i class="fas fa-book-reader absolute top-10 right-10 text-9xl"></i>
+        </div>
+        <div class="container mx-auto px-6 relative z-10 text-center">
+            <h1 class="text-4xl md:text-5xl font-playfair font-bold mb-4 animate-fade-in-up">My Enrolled Courses</h1>
+            <p class="text-xl text-gray-400 mb-8 animate-fade-in-up animation-delay-200">
+                Track your progress and access your learning materials
+            </p>
+        </div>
+    </header>
+
+    <!-- My Courses Section -->
+    <section class="py-20 bg-gray-50 dark:bg-gray-900 min-h-screen">
+        <div class="container mx-auto px-6">
+            <!-- Loading State -->
+            <div id="loading" class="text-center py-12 hidden">
+                <i class="fas fa-spinner fa-spin text-4xl text-amber-600"></i>
+                <p class="mt-4 text-gray-600 dark:text-gray-400">Loading your courses...</p>
+            </div>
+
+            <!-- Courses Grid -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8" id="myCoursesContainer">
+                <!-- Courses will be loaded dynamically -->
+            </div>
+
+            <div id="noResults" class="hidden text-center py-20">
+                <i class="fas fa-search text-6xl text-gray-300 dark:text-gray-600 mb-4"></i>
+                <p class="text-xl text-gray-600 dark:text-gray-400">No courses found matching your criteria</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-20 bg-gradient-to-br from-amber-600 to-amber-800 relative overflow-hidden">
+        <div class="absolute inset-0 opacity-10">
+            <i class="fas fa-balance-scale absolute top-10 right-10 text-9xl"></i>
+        </div>
+
+        <div class="container mx-auto px-6 relative z-10 text-center">
+            <h2 class="text-4xl md:text-5xl font-playfair font-bold text-white mb-6">
+                Ready to Start Your Legal Journey?
+            </h2>
+            <p class="text-xl text-white mb-8 max-w-2xl mx-auto">
+                Join thousands of successful legal professionals who started their journey with Renaicon
+            </p>
+            <a href="register.html"
+                class="inline-flex items-center bg-white text-amber-700 px-8 py-4 rounded-xl font-bold text-lg hover:bg-gray-100 transition-colors">
+                <i class="fas fa-user-plus mr-2"></i>
+                Register Now
+            </a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12 relative overflow-hidden">
+        <div class="absolute inset-0 opacity-5">
+            <i class="fas fa-gavel absolute top-10 right-10 text-9xl"></i>
+        </div>
+
+        <div class="container mx-auto px-6 relative z-10">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8 mb-8">
+                <div>
+                    <div class="flex items-center space-x-2 mb-4">
+                        <div
+                            class="w-10 h-10 bg-gradient-to-br from-amber-500 to-amber-700 rounded-lg flex items-center justify-center">
+                            <i class="fas fa-balance-scale text-white"></i>
+                        </div>
+                        <span class="text-2xl font-playfair font-bold">Renaicon</span>
+                    </div>
+                    <p class="text-gray-400">
+                        Empowering legal minds with expert guidance and world-class training.
+                    </p>
+                </div>
+
+                <div>
+                    <h3 class="text-lg font-playfair font-bold mb-4">Quick Links</h3>
+                    <ul class="space-y-2">
+                        <li><a href="index.html" class="text-gray-400 hover:text-amber-500 transition-colors">Home</a>
+                        </li>
+                        <li><a href="about.html" class="text-gray-400 hover:text-amber-500 transition-colors">About</a>
+                        </li>
+                        <li><a href="courses.html"
+                                class="text-gray-400 hover:text-amber-500 transition-colors">Courses</a></li>
+                        <li><a href="blogs.html" class="text-gray-400 hover:text-amber-500 transition-colors">Blogs</a>
+                        </li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h3 class="text-lg font-playfair font-bold mb-4">Contact Us</h3>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><i class="fas fa-phone mr-2"></i>+91 98765 43210</li>
+                        <li><i class="fas fa-envelope mr-2"></i>info@renaicon.com</li>
+                        <li><i class="fas fa-map-marker-alt mr-2"></i>New Delhi, India</li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h3 class="text-lg font-playfair font-bold mb-4">Follow Us</h3>
+                    <div class="flex space-x-4">
+                        <a href="#"
+                            class="w-10 h-10 bg-gray-800 rounded-full flex items-center justify-center hover:bg-amber-600 transition-colors">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="#"
+                            class="w-10 h-10 bg-gray-800 rounded-full flex items-center justify-center hover:bg-amber-600 transition-colors">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                        <a href="#"
+                            class="w-10 h-10 bg-gray-800 rounded-full flex items-center justify-center hover:bg-amber-600 transition-colors">
+                            <i class="fab fa-linkedin-in"></i>
+                        </a>
+                        <a href="#"
+                            class="w-10 h-10 bg-gray-800 rounded-full flex items-center justify-center hover:bg-amber-600 transition-colors">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="border-t border-gray-800 pt-8 text-center text-gray-400">
+                <p>&copy; 2026 Renaicon. All rights reserved. | Designed with <i class="fas fa-heart text-red-500"></i>
+                    for Legal Excellence</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        // Course filtering functionality
+        const searchInput = document.getElementById('searchCourse');
+        const filterMode = document.getElementById('filterMode');
+        const filterDuration = document.getElementById('filterDuration');
+
+        function filterCourses() {
+            const searchTerm = searchInput.value.toLowerCase();
+            const selectedMode = filterMode.value;
+            const selectedDuration = filterDuration.value;
+
+            const courseCards = document.querySelectorAll('.course-card');
+            let visibleCount = 0;
+
+            courseCards.forEach(card => {
+                const title = card.querySelector('h3').textContent.toLowerCase();
+                const description = card.querySelector('p').textContent.toLowerCase();
+                const mode = card.querySelector('.fa-laptop').nextElementSibling.textContent;
+                const duration = card.querySelector('.fa-clock').nextElementSibling.textContent;
+
+                const matchesSearch = title.includes(searchTerm) || description.includes(searchTerm);
+                const matchesMode = !selectedMode || mode.includes(selectedMode);
+                const matchesDuration = !selectedDuration || duration.includes(selectedDuration);
+
+                if (matchesSearch && matchesMode && matchesDuration) {
+                    card.parentElement.style.display = 'block';
+                    visibleCount++;
+                } else {
+                    card.parentElement.style.display = 'none';
+                }
+            });
+
+            document.getElementById('noResults').classList.toggle('hidden', visibleCount > 0);
+        }
+
+        searchInput.addEventListener('input', filterCourses);
+        filterMode.addEventListener('change', filterCourses);
+        filterDuration.addEventListener('change', filterCourses);
+    </script>
+</body>
+
+</html>

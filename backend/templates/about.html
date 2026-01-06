@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us - Renaicon</title>
+    <meta name="description"
+        content="Learn about Renaicon's mission to empower legal professionals through expert training and comprehensive legal education programs.">
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+        }
+    </script>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="/static/styles.css">
+</head>
+
+<body class="font-inter bg-white dark:bg-gray-900 transition-colors duration-300">
+
+    <!-- Navigation -->
+    <nav id="navbar" class="fixed top-0 left-0 right-0 z-50 transition-all duration-300">
+        <div class="container mx-auto px-6 py-4">
+            <div class="flex items-center justify-between">
+                <a href="index.html" class="flex items-center space-x-2 group">
+                    <div
+                        class="w-10 h-10 bg-gradient-to-br from-amber-500 to-amber-700 rounded-lg flex items-center justify-center transform group-hover:scale-110 transition-transform duration-300">
+                        <i class="fas fa-balance-scale text-white text-xl"></i>
+                    </div>
+                    <span class="text-2xl font-playfair font-bold text-gray-900 dark:text-white">Renaicon</span>
+                </a>
+
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="index.html" class="nav-link">Home</a>
+                    <a href="about.html" class="nav-link active">About</a>
+                    <a href="courses.html" class="nav-link">Courses</a>
+                    <a href="blogs.html" class="nav-link">Blogs</a>
+                    <a href="login.html" class="btn-primary">Login</a>
+                </div>
+
+                <button id="themeToggle"
+                    class="hidden md:block ml-4 p-2 rounded-lg hover:bg-gray-100 dark:hover:bg-gray-800 transition-colors">
+                    <i class="fas fa-moon dark:hidden text-gray-700"></i>
+                    <i class="fas fa-sun hidden dark:block text-yellow-400"></i>
+                </button>
+
+                <button id="mobileMenuBtn" class="md:hidden text-gray-700 dark:text-gray-300">
+                    <i class="fas fa-bars text-2xl"></i>
+                </button>
+            </div>
+
+            <div id="mobileMenu" class="hidden md:hidden mt-4 pb-4 space-y-3">
+                <a href="index.html" class="block nav-link-mobile">Home</a>
+                <a href="about.html" class="block nav-link-mobile">About</a>
+                <a href="courses.html" class="block nav-link-mobile">Courses</a>
+                <a href="blogs.html" class="block nav-link-mobile">Blogs</a>
+                <a href="login.html" class="block nav-link-mobile">Login</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="relative min-h-[50vh] flex items-center justify-center overflow-hidden pt-20">
+        <div class="absolute inset-0 opacity-5 dark:opacity-10">
+            <div class="absolute inset-0 bg-gradient-to-br from-amber-900 via-gray-900 to-blue-900"></div>
+            <div class="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 text-9xl">
+                <i class="fas fa-landmark"></i>
+            </div>
+        </div>
+
+        <div class="container mx-auto px-6 relative z-10 text-center py-20">
+            <h1 class="text-5xl md:text-6xl font-playfair font-bold text-gray-900 dark:text-white mb-6">
+                About <span class="text-gradient">Renaicon</span>
+            </h1>
+            <p class="text-xl text-gray-600 dark:text-gray-300 max-w-3xl mx-auto">
+                Pioneering Legal Education Excellence Since 2011
+            </p>
+        </div>
+    </section>
+
+    <!-- Our Story Section -->
+    <section class="py-20 relative overflow-hidden">
+        <div class="absolute inset-0 opacity-5">
+            <i class="fas fa-balance-scale absolute top-10 right-10 text-9xl"></i>
+        </div>
+
+        <div class="container mx-auto px-6 relative z-10">
+            <div class="max-w-4xl mx-auto">
+                <div class="glass-card p-8 md:p-12 rounded-2xl">
+                    <h2 class="text-4xl font-playfair font-bold text-gray-900 dark:text-white mb-6">Our Story</h2>
+                    <div class="space-y-4 text-lg text-gray-600 dark:text-gray-300 leading-relaxed">
+                        <p>
+                            Founded in 2011, Renaicon emerged from a vision to bridge the gap between academic legal
+                            education and practical legal expertise. Our founders, a group of distinguished advocates
+                            and legal scholars, recognized the need for comprehensive training that prepares legal
+                            professionals for real-world challenges.
+                        </p>
+                        <p>
+                            Over the past 15 years, we have grown from a small training center to a premier legal
+                            education institution, serving thousands of students across India. Our commitment to
+                            excellence, practical training, and ethical legal practice has made us a trusted name in
+                            legal education.
+                        </p>
+                        <p>
+                            Today, Renaicon stands as a beacon of legal excellence, offering cutting-edge courses,
+                            expert mentorship, and career guidance to aspiring advocates, judiciary aspirants, corporate
+                            professionals, and legal researchers.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Mission & Vision Section -->
+    <section
+        class="py-20 bg-gradient-to-br from-gray-50 to-gray-100 dark:from-gray-800 dark:to-gray-900 relative overflow-hidden">
+        <div class="absolute inset-0 opacity-5">
+            <i class="fas fa-gavel absolute bottom-10 left-10 text-9xl"></i>
+        </div>
+
+        <div class="container mx-auto px-6 relative z-10">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-6xl mx-auto">
+                <div class="glass-card p-8 rounded-2xl">
+                    <div
+                        class="w-16 h-16 bg-gradient-to-br from-amber-500 to-amber-700 rounded-full flex items-center justify-center mb-6">
+                        <i class="fas fa-bullseye text-3xl text-white"></i>
+                    </div>
+                    <h3 class="text-3xl font-playfair font-bold text-gray-900 dark:text-white mb-4">Our Mission</h3>
+                    <p class="text-lg text-gray-600 dark:text-gray-300 leading-relaxed">
+                        To empower legal professionals with comprehensive knowledge, practical skills, and ethical
+                        values that enable them to excel in their careers and contribute meaningfully to the justice
+                        system.
+                    </p>
+                </div>
+
+                <div class="glass-card p-8 rounded-2xl">
+                    <div
+                        class="w-16 h-16 bg-gradient-to-br from-blue-500 to-blue-700 rounded-full flex items-center justify-center mb-6">
+                        <i class="fas fa-eye text-3xl text-white"></i>
+                    </div>
+                    <h3 class="text-3xl font-playfair font-bold text-gray-900 dark:text-white mb-4">Our Vision</h3>
+                    <p class="text-lg text-gray-600 dark:text-gray-300 leading-relaxed">
+                        To be the leading legal education institution in India, recognized for producing competent,
+                        ethical, and socially responsible legal professionals who uphold the principles of justice and
+                        equality.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Core Values Section -->
+    <section class="py-20 relative overflow-hidden">
+        <div class="container mx-auto px-6 relative z-10">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl md:text-5xl font-playfair font-bold text-gray-900 dark:text-white mb-4">
+                    Our Core Values
+                </h2>
+                <p class="text-lg text-gray-600 dark:text-gray-300 max-w-2xl mx-auto">
+                    The principles that guide everything we do
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-6xl mx-auto">
+                <div class="feature-card text-center">
+                    <div class="icon-wrapper bg-gradient-to-br from-amber-500 to-amber-700 mx-auto">
+                        <i class="fas fa-award text-4xl"></i>
+                    </div>
+                    <h3 class="text-2xl font-playfair font-bold text-gray-900 dark:text-white mb-3">Excellence</h3>
+                    <p class="text-gray-600 dark:text-gray-300">
+                        We strive for the highest standards in legal education and training
+                    </p>
+                </div>
+
+                <div class="feature-card text-center">
+                    <div class="icon-wrapper bg-gradient-to-br from-blue-500 to-blue-700 mx-auto">
+                        <i class="fas fa-handshake text-4xl"></i>
+                    </div>
+                    <h3 class="text-2xl font-playfair font-bold text-gray-900 dark:text-white mb-3">Integrity</h3>
+                    <p class="text-gray-600 dark:text-gray-300">
+                        Upholding ethical standards and professional responsibility in all aspects
+                    </p>
+                </div>
+
+                <div class="feature-card text-center">
+                    <div class="icon-wrapper bg-gradient-to-br from-green-500 to-green-700 mx-auto">
+                        <i class="fas fa-lightbulb text-4xl"></i>
+                    </div>
+                    <h3 class="text-2xl font-playfair font-bold text-gray-900 dark:text-white mb-3">Innovation</h3>
+                    <p class="text-gray-600 dark:text-gray-300">
+                        Embracing modern teaching methods and technology for effective learning
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Journey Timeline Section -->
+    <section
+        class="py-20 bg-gradient-to-br from-gray-50 to-gray-100 dark:from-gray-800 dark:to-gray-900 relative overflow-hidden">
+        <div class="absolute inset-0 opacity-5">
+            <i class="fas fa-balance-scale absolute top-20 right-20 text-9xl"></i>
+        </div>
+
+        <div class="container mx-auto px-6 relative z-10">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl md:text-5xl font-playfair font-bold text-gray-900 dark:text-white mb-4">
+                    Our Journey
+                </h2>
+                <p class="text-lg text-gray-600 dark:text-gray-300 max-w-2xl mx-auto">
+                    Milestones in our path to legal education excellence
+                </p>
+            </div>
+
+            <div class="max-w-4xl mx-auto">
+                <div class="timeline-item">
+                    <div class="glass-card p-6 rounded-xl">
+                        <div class="text-2xl font-bold text-amber-600 mb-2">2011</div>
+                        <h3 class="text-xl font-playfair font-bold text-gray-900 dark:text-white mb-2">Foundation</h3>
+                        <p class="text-gray-600 dark:text-gray-300">Renaicon was established with a vision to transform
+                            legal education in India</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="glass-card p-6 rounded-xl">
+                        <div class="text-2xl font-bold text-amber-600 mb-2">2014</div>
+                        <h3 class="text-xl font-playfair font-bold text-gray-900 dark:text-white mb-2">Expansion</h3>
+                        <p class="text-gray-600 dark:text-gray-300">Launched online courses, reaching students across
+                            multiple states</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="glass-card p-6 rounded-xl">
+                        <div class="text-2xl font-bold text-amber-600 mb-2">2017</div>
+                        <h3 class="text-xl font-playfair font-bold text-gray-900 dark:text-white mb-2">Recognition</h3>
+                        <p class="text-gray-600 dark:text-gray-300">Received national recognition for excellence in
+                            legal education</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="glass-card p-6 rounded-xl">
+                        <div class="text-2xl font-bold text-amber-600 mb-2">2020</div>
+                        <h3 class="text-xl font-playfair font-bold text-gray-900 dark:text-white mb-2">Digital
+                            Transformation</h3>
+                        <p class="text-gray-600 dark:text-gray-300">Fully integrated digital learning platform with
+                            interactive sessions</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="glass-card p-6 rounded-xl">
+                        <div class="text-2xl font-bold text-amber-600 mb-2">2023</div>
+                        <h3 class="text-xl font-playfair font-bold text-gray-900 dark:text-white mb-2">5000+ Alumni</h3>
+                        <p class="text-gray-600 dark:text-gray-300">Celebrated training over 5000 successful legal
+                            professionals</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="glass-card p-6 rounded-xl">
+                        <div class="text-2xl font-bold text-amber-600 mb-2">2026</div>
+                        <h3 class="text-xl font-playfair font-bold text-gray-900 dark:text-white mb-2">Future Forward
+                        </h3>
+                        <p class="text-gray-600 dark:text-gray-300">Continuing to innovate and lead in legal education
+                            excellence</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Expertise Areas Section -->
+    <section class="py-20 relative overflow-hidden">
+        <div class="container mx-auto px-6 relative z-10">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl md:text-5xl font-playfair font-bold text-gray-900 dark:text-white mb-4">
+                    Our Legal Expertise
+                </h2>
+                <p class="text-lg text-gray-600 dark:text-gray-300 max-w-2xl mx-auto">
+                    Comprehensive training across all major areas of law
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 max-w-6xl mx-auto">
+                <div class="glass-card p-6 text-center">
+                    <i class="fas fa-landmark text-4xl text-amber-600 mb-4"></i>
+                    <h3 class="text-lg font-bold text-gray-900 dark:text-white">Constitutional Law</h3>
+                </div>
+                <div class="glass-card p-6 text-center">
+                    <i class="fas fa-user-shield text-4xl text-amber-600 mb-4"></i>
+                    <h3 class="text-lg font-bold text-gray-900 dark:text-white">Criminal Law</h3>
+                </div>
+                <div class="glass-card p-6 text-center">
+                    <i class="fas fa-building text-4xl text-amber-600 mb-4"></i>
+                    <h3 class="text-lg font-bold text-gray-900 dark:text-white">Corporate Law</h3>
+                </div>
+                <div class="glass-card p-6 text-center">
+                    <i class="fas fa-file-contract text-4xl text-amber-600 mb-4"></i>
+                    <h3 class="text-lg font-bold text-gray-900 dark:text-white">Contract Law</h3>
+                </div>
+                <div class="glass-card p-6 text-center">
+                    <i class="fas fa-home text-4xl text-amber-600 mb-4"></i>
+                    <h3 class="text-lg font-bold text-gray-900 dark:text-white">Property Law</h3>
+                </div>
+                <div class="glass-card p-6 text-center">
+                    <i class="fas fa-users text-4xl text-amber-600 mb-4"></i>
+                    <h3 class="text-lg font-bold text-gray-900 dark:text-white">Family Law</h3>
+                </div>
+                <div class="glass-card p-6 text-center">
+                    <i class="fas fa-lightbulb text-4xl text-amber-600 mb-4"></i>
+                    <h3 class="text-lg font-bold text-gray-900 dark:text-white">IP Rights</h3>
+                </div>
+                <div class="glass-card p-6 text-center">
+                    <i class="fas fa-globe text-4xl text-amber-600 mb-4"></i>
+                    <h3 class="text-lg font-bold text-gray-900 dark:text-white">International Law</h3>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12 relative overflow-hidden">
+        <div class="absolute inset-0 opacity-5">
+            <i class="fas fa-gavel absolute top-10 right-10 text-9xl"></i>
+        </div>
+
+        <div class="container mx-auto px-6 relative z-10">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8 mb-8">
+                <div>
+                    <div class="flex items-center space-x-2 mb-4">
+                        <div
+                            class="w-10 h-10 bg-gradient-to-br from-amber-500 to-amber-700 rounded-lg flex items-center justify-center">
+                            <i class="fas fa-balance-scale text-white"></i>
+                        </div>
+                        <span class="text-2xl font-playfair font-bold">Renaicon</span>
+                    </div>
+                    <p class="text-gray-400">
+                        Empowering legal minds with expert guidance and world-class training.
+                    </p>
+                </div>
+
+                <div>
+                    <h3 class="text-lg font-playfair font-bold mb-4">Quick Links</h3>
+                    <ul class="space-y-2">
+                        <li><a href="index.html" class="text-gray-400 hover:text-amber-500 transition-colors">Home</a>
+                        </li>
+                        <li><a href="about.html" class="text-gray-400 hover:text-amber-500 transition-colors">About</a>
+                        </li>
+                        <li><a href="courses.html"
+                                class="text-gray-400 hover:text-amber-500 transition-colors">Courses</a></li>
+                        <li><a href="blogs.html" class="text-gray-400 hover:text-amber-500 transition-colors">Blogs</a>
+                        </li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h3 class="text-lg font-playfair font-bold mb-4">Contact Us</h3>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><i class="fas fa-phone mr-2"></i>+91 98765 43210</li>
+                        <li><i class="fas fa-envelope mr-2"></i>info@renaicon.com</li>
+                        <li><i class="fas fa-map-marker-alt mr-2"></i>New Delhi, India</li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h3 class="text-lg font-playfair font-bold mb-4">Follow Us</h3>
+                    <div class="flex space-x-4">
+                        <a href="#"
+                            class="w-10 h-10 bg-gray-800 rounded-full flex items-center justify-center hover:bg-amber-600 transition-colors">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="#"
+                            class="w-10 h-10 bg-gray-800 rounded-full flex items-center justify-center hover:bg-amber-600 transition-colors">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                        <a href="#"
+                            class="w-10 h-10 bg-gray-800 rounded-full flex items-center justify-center hover:bg-amber-600 transition-colors">
+                            <i class="fab fa-linkedin-in"></i>
+                        </a>
+                        <a href="#"
+                            class="w-10 h-10 bg-gray-800 rounded-full flex items-center justify-center hover:bg-amber-600 transition-colors">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="border-t border-gray-800 pt-8 text-center text-gray-400">
+                <p>&copy; 2026 Renaicon. All rights reserved. | Designed with <i class="fas fa-heart text-red-500"></i>
+                    for Legal Excellence</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="/static/script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,24 @@
+services:
+  - type: web
+    name: renaicon
+    runtime: python
+    rootDir: backend
+    buildCommand: ./build.sh
+    startCommand: gunicorn renaicon_backend.wsgi:application
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.10.0
+      - key: DATABASE_URL
+        fromDatabase:
+          name: renaicon-db
+          property: connectionString
+      - key: SECRET_KEY
+        generateValue: true
+      - key: RENDER_EXTERNAL_HOSTNAME
+        sync: false
+
+databases:
+  - name: renaicon-db
+    databaseName: renaicon
+    user: renaicon
+    plan: free

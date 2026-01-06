@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <style>
+        body {
+            font-family: 'Georgia', serif;
+            background-color: #f3f4f6;
+            margin: 0;
+            padding: 0;
+        }
+
+        .container {
+            max-width: 600px;
+            margin: 0 auto;
+            background-color: #ffffff;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        .header {
+            background: linear-gradient(135deg, #1e3a8a 0%, #0f172a 100%);
+            padding: 30px;
+            text-align: center;
+            color: #ffffff;
+        }
+
+        .logo {
+            font-size: 28px;
+            font-weight: bold;
+            color: #d97706;
+            margin-bottom: 5px;
+        }
+
+        .subtitle {
+            font-size: 14px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            color: #94a3b8;
+        }
+
+        .content {
+            padding: 40px;
+            color: #333333;
+            line-height: 1.6;
+        }
+
+        .greeting {
+            font-size: 20px;
+            font-weight: bold;
+            margin-bottom: 20px;
+            color: #1e3a8a;
+        }
+
+        .details-box {
+            background-color: #f8fafc;
+            border-left: 4px solid #d97706;
+            padding: 20px;
+            margin: 20px 0;
+        }
+
+        .footer {
+            background-color: #0f172a;
+            padding: 20px;
+            text-align: center;
+            color: #94a3b8;
+            font-size: 12px;
+        }
+
+        .btn {
+            display: inline-block;
+            background-color: #d97706;
+            color: white;
+            padding: 12px 24px;
+            text-decoration: none;
+            border-radius: 4px;
+            margin-top: 20px;
+            font-weight: bold;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <div class="header">
+            <div class="logo">RENAICON</div>
+            <div class="subtitle">Legal Excellence & Training</div>
+        </div>
+        <div class="content">
+            <div class="greeting">Dear {{ full_name }},</div>
+            <p>Thank you for requesting a free consultation with Renaicon. We have received your inquiry and our legal
+                experts are reviewing your details.</p>
+
+            <div class="details-box">
+                <p><strong>Reference ID:</strong> #CONS-{{ id }}</p>
+                <p><strong>Subject:</strong> {{ qualification }} Consultation</p>
+                <p><strong>Status:</strong> Under Review</p>
+            </div>
+
+            <p>One of our senior consultants will reach out to you within 24 hours at <strong>{{ phone }}</strong> to
+                schedule your session.</p>
+
+            <p>Validating your path to legal success is our priority.</p>
+
+            <center>
+                <a href="http://localhost:8000" class="btn">Visit Website</a>
+            </center>
+        </div>
+        <div class="footer">
+            &copy; 2026 Renaicon Legal Training. All rights reserved.<br>
+            New Delhi, India
+        </div>
+    </div>
+</body>
+
+</html>
